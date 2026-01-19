@@ -404,7 +404,7 @@ export interface HomepagePhilosophy extends Struct.ComponentSchema {
     displayName: 'philosophy ';
   };
   attributes: {
-    description: Schema.Attribute.String;
+    description: Schema.Attribute.Text;
     items: Schema.Attribute.Component<'elements.philosophy-card', true>;
     title: Schema.Attribute.String;
   };
