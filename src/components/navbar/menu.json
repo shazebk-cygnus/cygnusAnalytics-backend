@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_navbar_menus",
+  "info": {
+    "displayName": "navItem"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "dropdownItem": {
+      "type": "component",
+      "component": "navbar.dropdown-item",
+      "repeatable": true
+    },
+    "featureCard": {
+      "type": "component",
+      "component": "navbar.featured-card",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

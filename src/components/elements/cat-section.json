@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_elements_cat_sections",
+  "info": {
+    "displayName": "cta-section"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    },
+    "bgImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "maxWidth": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_career_openings",
+  "info": {
+    "displayName": "Openings"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "jobs": {
+      "type": "component",
+      "component": "career.jobs",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

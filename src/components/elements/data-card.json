@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_elements_data_cards",
+  "info": {
+    "displayName": "data-card"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "number": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "bgColors": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

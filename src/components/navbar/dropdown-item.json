@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_navbar_dropdown_items",
+  "info": {
+    "displayName": "dropdown-item"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "icon": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

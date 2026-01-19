@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_diagonal_capabilities",
+  "info": {
+    "displayName": "string-item"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

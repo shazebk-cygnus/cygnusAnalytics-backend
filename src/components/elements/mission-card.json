@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_elements_mission_cards",
+  "info": {
+    "displayName": "mission-card"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "staggerClass": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

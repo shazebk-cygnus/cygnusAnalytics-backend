@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_horizontal_key_points",
+  "info": {
+    "displayName": "key-points"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

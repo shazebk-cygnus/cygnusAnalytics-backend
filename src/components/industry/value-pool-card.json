@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_industry_value_pool_cards",
+  "info": {
+    "displayName": "value-pool-card"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "icon": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

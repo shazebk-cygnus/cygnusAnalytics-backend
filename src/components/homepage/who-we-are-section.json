@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_homepage_who_we_are_sections",
+  "info": {
+    "displayName": "who-we-are-section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "triangleImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "triangleVideo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "cardItems": {
+      "type": "component",
+      "component": "elements.who-we-are-card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

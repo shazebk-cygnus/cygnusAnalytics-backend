@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_career_qualifications",
+  "info": {
+    "displayName": "bulletPoints"
+  },
+  "options": {},
+  "attributes": {
+    "point": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

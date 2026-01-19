@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_navbar_featured_cards",
+  "info": {
+    "displayName": "featured-card"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "link": {
+      "type": "string"
+    },
+    "linear": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

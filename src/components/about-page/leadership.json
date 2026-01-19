@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_about_page_leaderships",
+  "info": {
+    "displayName": "Leadership"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "Heads": {
+      "type": "component",
+      "component": "about-page.heads-card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

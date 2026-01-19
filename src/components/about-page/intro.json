@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_about_page_intros",
+  "info": {
+    "displayName": "Intro"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "features": {
+      "type": "component",
+      "component": "about-page.features",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

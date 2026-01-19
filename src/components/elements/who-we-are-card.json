@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_elements_who_we_are_cards",
+  "info": {
+    "displayName": "who-we-are-card"
+  },
+  "options": {},
+  "attributes": {
+    "order": {
+      "type": "integer"
+    },
+    "icon": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

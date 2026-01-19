@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_homepage_why_joins",
+  "info": {
+    "displayName": "why-join"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "whyJoinCard": {
+      "type": "component",
+      "component": "elements.card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

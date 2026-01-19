@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_homepage_retro_grid_sections",
+  "info": {
+    "displayName": "retro-grid-section"
+  },
+  "options": {},
+  "attributes": {
+    "h1": {
+      "type": "string"
+    },
+    "h2": {
+      "type": "string"
+    },
+    "h3": {
+      "type": "string"
+    },
+    "retroLinks": {
+      "type": "component",
+      "component": "elements.retro-grid",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

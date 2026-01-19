@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_career_why_uses",
+  "info": {
+    "displayName": "why-us"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "features": {
+      "type": "component",
+      "component": "career.features",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

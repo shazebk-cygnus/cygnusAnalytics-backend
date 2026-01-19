@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_homepage_mission_sections",
+  "info": {
+    "displayName": "mission-section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "missionCards": {
+      "type": "component",
+      "component": "elements.mission-card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

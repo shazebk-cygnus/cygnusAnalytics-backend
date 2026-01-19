@@ -1,0 +1,40 @@
+{
+  "collectionName": "components_career_jobs",
+  "info": {
+    "displayName": "jobs"
+  },
+  "options": {},
+  "attributes": {
+    "position": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "Full Time",
+        "Part Time",
+        "Internship"
+      ]
+    },
+    "experience": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "qualifications": {
+      "type": "component",
+      "component": "career.qualifications",
+      "repeatable": true
+    },
+    "skills": {
+      "type": "component",
+      "component": "career.qualifications",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

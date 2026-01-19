@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_elements_retro_grids",
+  "info": {
+    "displayName": "retro-grid"
+  },
+  "options": {},
+  "attributes": {
+    "order": {
+      "type": "integer"
+    },
+    "name": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

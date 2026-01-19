@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_footer_footer_nav_items",
+  "info": {
+    "displayName": "footer-navItem"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "dropdown": {
+      "type": "component",
+      "component": "footer.footer-dropdown-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

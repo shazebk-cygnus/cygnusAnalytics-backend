@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_footer_bottom_links",
+  "info": {
+    "displayName": "bottom-link"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
